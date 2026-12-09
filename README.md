@@ -33,3 +33,6 @@ A simple and user-friendly Student Management System developed using React JS.
 ## Developed By
 
 Mohanapriya G S
+## Project Screenshot
+
+![Student Management System](./Screenshot%20(208).png)
